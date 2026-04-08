@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased font-sans;
+}
+
+* {
+  @apply outline-none;
+}
+
+::selection {
+  background: rgba(15, 23, 42, 0.15);
+}
